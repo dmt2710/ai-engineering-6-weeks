@@ -1,0 +1,5 @@
+smolagents>=1.0
+litellm>=1.50
+tavily-python>=0.5
+beautifulsoup4
+langgraph>=0.2  # optional, for stretch goals

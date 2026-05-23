@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Env
+.env
+.env.local
+*.key
+
+# Data
+data/
+chroma_store/
+*.pt
+*.bin
+*.safetensors
+*.gguf
+
+# Outputs
+outputs/
+wandb/
+checkpoints/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log

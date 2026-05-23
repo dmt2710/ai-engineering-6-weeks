@@ -1,0 +1,7 @@
+diffusers>=0.31
+torch>=2.2
+transformers>=4.45
+accelerate
+xformers  # optional speedup
+peft
+controlnet_aux  # optional, for ControlNet

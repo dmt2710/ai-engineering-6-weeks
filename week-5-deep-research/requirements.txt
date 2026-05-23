@@ -1,0 +1,6 @@
+langgraph>=0.2
+langchain>=0.3
+langchain-openai
+langchain-community
+ollama
+tavily-python

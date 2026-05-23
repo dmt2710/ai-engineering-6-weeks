@@ -1,0 +1,24 @@
+# Base dependencies — each week's folder may add more
+# Install per-week extras with: pip install -r week-X/requirements.txt
+
+# Core
+numpy>=1.26
+torch>=2.2
+transformers>=4.45
+datasets>=2.20
+accelerate>=0.34
+tiktoken>=0.7
+
+# Notebooks
+jupyter
+ipykernel
+matplotlib
+tqdm
+
+# UI for shipping projects
+gradio>=4.44
+streamlit>=1.38
+
+# Utilities
+python-dotenv
+requests
